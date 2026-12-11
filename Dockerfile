@@ -6,8 +6,12 @@ ARG PANDOC_VERSION=2.17.1.1-2~deb12u1
 ENV PANDOC_VERSION=${PANDOC_VERSION}
 ENV TEXMFCACHE=/tmp
 
-RUN apt update \
-    && apt install -y \
+# Obviously this is nonideal, but this image fails to now build because these repositories
+# are so old. Updating to a newer debian image and the newer versions of context and pandoc thereof
+# totally breaks the scripts in this repository that use them and I don't feel like tracking
+# down the particular ways in which they've broken backwards-compatibility this time. So here we are...
+RUN apt update --allow-insecure-repositories \
+    && apt install -y --allow-unauthenticated \
         context=${CONTEXT_VERSION} \
         git \
         pandoc=${PANDOC_VERSION} \

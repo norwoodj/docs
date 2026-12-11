@@ -9,7 +9,7 @@ services:
       PHONE_NUMBER:
       USER: ${USER}
       VERSION:
-    user: ${USER_IDS}
+    userns_mode: "keep-id"
     volumes:
       - type: bind
         source: .

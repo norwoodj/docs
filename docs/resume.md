@@ -10,7 +10,7 @@ John Norwood
 
 Summary
 -------
-Principal Software engineer with over 11 years of experience building, deploying, and supporting production
+Principal Software engineer with over 12 years of experience building, deploying, and supporting production
 applications as well as leading large cross-functional initiatives with both internal and external stakeholders.
 Areas of expertise include:
 
@@ -40,10 +40,10 @@ OSes
 
 Work Experience
 ---------------
-May 2025 - Present
+May 2025 - August 2026 
 :   [Oracle Cloud Infrastructure](https://www.oracle.com/cloud) (Austin, Texas) - Principal Software Engineer
 
-    * May 2025 - Present | Light Weight Infrastructure (LWI) Data Plane Team
+    * May 2025 - August 2026 | Light Weight Infrastructure (LWI) Data Plane Team
 
 * Designed and built the container/VM orchestration data plane node agent for the LWI platform in async Rust.
 * Implemented an IPv6-only L2 overlay network for firecracker VMs using [macvlan](https://developers.redhat.com/articles/2026/04/03/introduction-to-linux-interfaces-for-virtual-networking#macvlan)
@@ -92,7 +92,7 @@ Sep 2019 - Oct 2024
 [Personal Projects](https://github.com/norwoodj)
 -----------------
 [helm-docs](https://github.com/norwoodj/helm-docs)
-:   An automatic markdown documentation generator for Helm charts with over 1700 stars on Github, more than 1 million image pulls from
+:   An automatic markdown documentation generator for Helm charts with over 1800 stars on Github, more than 1 million image pulls from
     Docker Hub, and in use by dozens of organizations.
 
 Education
